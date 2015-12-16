@@ -23,7 +23,7 @@ In the CiviCRM main dashboard menu:
 ## Enabling CiviVolunteer ##
 
 * If necessary, click Enable after the extension has been downloaded and installed
-* When the extension is enabled, it should show up as green highlighted, and the option to Disable will present.
+* When the extension is enabled, it should show up as green highlighted, and the option to Disable will be present.
 
 [insert screenshot of finished process]
 
