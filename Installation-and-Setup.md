@@ -1,6 +1,7 @@
 ## Obtaining the latest stable version of CiviVolunteer ##
 
 Make sure that CiviCRM Extensions are enabled correctly:
+
 [Enabling CiviCRM Extensions](http://wiki.civicrm.org/confluence/display/CRMDOC/Extensions)
 
 In the CiviCRM main dashboard menu:
