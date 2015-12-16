@@ -15,6 +15,10 @@ In the CiviCRM main dashboard menu:
 
 * Click Download (and Download/Install as necessary on following screens)
 
+* It will also be necessary to install the following dependencies (which eventually may be installed in the same manner as the CiviVolunteer extension):
+
+[Angular Profiles](https://github.com/ginkgostreet/org.civicrm.angularprofiles)
+
 
 ## Enabling CiviVolunteer ##
 
