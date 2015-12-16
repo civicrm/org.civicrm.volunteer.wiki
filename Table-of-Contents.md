@@ -36,3 +36,8 @@
 ### Case Studies ###
 * Trash Removal Volunteer Event
 * Construction Project Volunteer Event
+
+### Get Involved and Contribute ###
+* Submit feedback regarding bugs, issues, or problems.
+* Donate to continuing development of this project.
+* Work directly on this project as a developer.
