@@ -12,6 +12,14 @@
 * Working with "Volunteer Sign Up" Profiles
 * Scheduling Volunteers
 
+### Interface Walkthrough ###
+* New Volunteer Project
+* Manage Volunteer Projects
+* Configure Roles
+* Configure Project Relationships
+* Volunteer Interest Form
+* Search for Volunteer Opportunities
+
 ### How to... ###
 * Create volunteer opportunities associated with events
 * Create & manage volunteer assignments & shifts
@@ -19,11 +27,8 @@
 * Allow volunteers to rate their skill level for specific assignments
 * Track volunteer hours
 * Rate volunteer performance
+* Create volunteer reports
 
 ### Case Studies ###
 * Trash Removal Volunteer Event
 * Construction Project Volunteer Event
-* Create volunteer reports
-
-
-
