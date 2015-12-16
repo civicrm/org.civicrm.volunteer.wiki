@@ -6,11 +6,11 @@
 
 ### Quick-Start Orientation ###
 * CiviVolunteer Quick Tour
-* * Top-Level Organization
-* * Creating Volunteer Roles
-* * Creating Volunteer Needs
-* * Working with "Volunteer Sign Up" Profiles
-* * Scheduling Volunteers
+* Top-Level Organization
+* Creating Volunteer Roles
+* Creating Volunteer Needs
+* Working with "Volunteer Sign Up" Profiles
+* Scheduling Volunteers
 
 ### How to... ###
 * Create volunteer opportunities associated with events
