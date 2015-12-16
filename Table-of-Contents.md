@@ -1,7 +1,7 @@
 ## What can I expect to learn from this Wiki? ##
 
 ### Installation and Setup ###
-* Obtaining the latest stable version of CiviVolunteer
+* [Obtaining the latest stable version of CiviVolunteer](https://github.com/civicrm/org.civicrm.volunteer/wiki/Installation-and-Setup)
 * Enabling CiviVolunteer
 
 ### Quick-Start Orientation ###
