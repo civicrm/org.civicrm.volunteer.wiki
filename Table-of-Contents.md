@@ -17,7 +17,7 @@
 * Configuration of permissions
 
 ### Interface Walkthrough ###
-* New Volunteer Project
+* [New Volunteer Project](https://github.com/civicrm/org.civicrm.volunteer/wiki/Interface-Walkthrough)
 * Manage Volunteer Projects
 * Configure Roles
 * Configure Project Relationships
