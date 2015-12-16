@@ -12,6 +12,10 @@
 * Working with "Volunteer Sign Up" Profiles
 * Scheduling Volunteers
 
+### Working with Permissions ###
+* Permissions unique to Civi Volunteer
+* Configuration of permissions
+
 ### Interface Walkthrough ###
 * New Volunteer Project
 * Manage Volunteer Projects
