@@ -1,0 +1,29 @@
+## What can I expect to learn from this Wiki? ##
+
+### Installation and Setup ###
+* Obtaining the latest stable version of CiviVolunteer
+* Enabling CiviVolunteer
+
+### Quick-Start Orientation ###
+* CiviVolunteer Quick Tour
+* * Top-Level Organization
+* * Creating Volunteer Roles
+* * Creating Volunteer Needs
+* * Working with "Volunteer Sign Up" Profiles
+* * Scheduling Volunteers
+
+### How to... ###
+* Create volunteer opportunities associated with events
+* Create & manage volunteer assignments & shifts
+* Enable volunteers to sign up for shifts or assign them to shifts
+* Allow volunteers to rate their skill level for specific assignments
+* Track volunteer hours
+* Rate volunteer performance
+
+### Case Studies ###
+* Trash Removal Volunteer Event
+* Construction Project Volunteer Event
+* Create volunteer reports
+
+
+
