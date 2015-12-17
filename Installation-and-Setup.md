@@ -21,7 +21,7 @@ In the CiviCRM main dashboard menu:
 
 For more information about manual installation of dependencies, please visit:
 
-[Enabling CiviCRM Extensions - Installing manually](http://wiki.civicrm.org/confluence/display/CRMDOC/Extensions)
+[Manual Installation of Native Extensions](http://wiki.civicrm.org/confluence/display/CRMDOC/Extensions#Extensions-Installinganewextension)
 
 
 ## Enabling CiviVolunteer ##
