@@ -7,17 +7,24 @@ Make sure that CiviCRM Extensions are enabled correctly:
 In the CiviCRM main dashboard menu:
 * Administer > System Settings > Manage Extensions
 
-[insert screenshot here of menu and resulting page]
+[manage-extensions-menu.png]
+
+[namage-extensions-page.png]
 
 * Sort by name (and/or scroll) until "CiviVolunteer" is found
 
-[insert screenshot of item found in the list and the download button highlighted]
+* Click Add New
+
+[manage-extensions-add-new.png]
 
 * Click Download (and Download/Install as necessary on following screens)
 
 * It will also be necessary to install the following dependencies manually (if this extension does not appear in the list):
 
 [Angular Profiles](https://github.com/ginkgostreet/org.civicrm.angularprofiles)
+
+[manual-install-plugin.png]
+
 
 For more information about manual installation of dependencies, please visit:
 
@@ -28,9 +35,6 @@ For more information about manual installation of dependencies, please visit:
 
 * If necessary, click Enable after the extension has been downloaded and installed
 * When the extension is enabled, it should show up as green highlighted, and the option to Disable will be present.
+* The following image shows the CiviVolunteer Extension and its required dependencies installed and enabled:
 
-[insert screenshot of finished process]
-
-
-
-
+[install-complete-step.png]
