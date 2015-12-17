@@ -34,6 +34,17 @@ to potential volunteers searching for volunteer opportunities.
 
 This is potentially useful for projects that are still in the planning phase, which should not allow potential volunteers to sign up, just yet.
 
+* **Relationships: Owner, Manager, Beneficiary**
+
+These relationships are specific to CiviVolunteer, and are self-documented on this screen as to their intended usage. If necessary, [learn how CiviCRM handles Relationships](http://book.civicrm.org/user/organising-your-data/relationships/).
+
+* **Volunteer Registration**
+
+The first dropdown menu is a list of [CiviCRM Profiles](http://book.civicrm.org/user/organising-your-data/profiles/), and few special profiles that have been added specifically for CiviVolunteer (such as Volunteer Sign Up).
+
+The magnifying glass icon to the right allows a quick preview of the resulting form from that selected Profile.
+
+
 
 ### Manage Volunteer Projects  ###
 ### Configure Roles ###
